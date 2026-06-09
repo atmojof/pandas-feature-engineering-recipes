@@ -1,0 +1,28 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+
+# Python cache & environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data directories and large files
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.pkl
+*.pickle
+*.db
+*.sqlite
